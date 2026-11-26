@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WebApplication - Login</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/login.js" defer></script>
+</head>
+<body>
+
+    <main class="login-container">
+
+        <h1>Anmeldung</h1>
+
+        <form id="login-form">
+
+            <label for="username">Benutzername</label>
+
+            <input
+                type="text"
+                id="username"
+                autocomplete="username"
+                required
+            >
+
+            <label for="password">Passwort</label>
+
+            <input
+                type="password"
+                id="password"
+                autocomplete="current-password"
+                required
+            >
+
+            <button type="submit">Anmelden</button>
+
+            <p id="message" role="status"></p>
+
+        </form>
+
+    </main>
+
+</body>
+</html>

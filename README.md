@@ -1,4 +1,4 @@
-# WebApplication – Entwicklungsprojekt
+# WebApplication – Entwicklungsprojekt mit Login-Funktionalität
 
 ## Projektbeschreibung
 
@@ -48,3 +48,42 @@ Backend-Anwendung.
 **Hinweis:** Die simulierte Authentifizierung ist
 ausschließlich für Demonstrationszwecke vorgesehen
 und nicht für den produktiven Einsatz geeignet.
+
+## Anwendung starten
+
+Die Anwendung benötigt keine zusätzlichen Abhängigkeiten
+und keinen Webserver.
+
+Zum Starten muss die Datei `index.html` in einem
+Webbrowser geöffnet werden.
+
+Unter Windows kann die Anwendung auch über Git Bash
+gestartet werden:
+
+```bash
+start index.html
+```
+
+## Testzugangsdaten
+
+| Feld | Wert |
+| --- | --- |
+| Benutzername | demo |
+| Passwort | Demo123 |
+
+## Funktionalitäten
+
+- Eingabe von Benutzername und Passwort
+- Überprüfung der Pflichtfelder
+- Simulierte Authentifizierung
+- Anzeige einer Erfolgsmeldung
+- Anzeige einer Fehlermeldung bei falschen Zugangsdaten
+
+## Sicherheitshinweis
+
+Die Zugangsdaten dienen ausschließlich zu Testzwecken.
+
+Die Authentifizierung erfolgt lokal im Browser und
+ist nicht für den produktiven Einsatz geeignet.
+Eine produktive Anwendung benötigt eine serverseitige
+Authentifizierung und eine sichere Passwortverwaltung.
