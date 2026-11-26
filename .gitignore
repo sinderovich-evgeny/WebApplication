@@ -1,0 +1,32 @@
+# Entwicklungsumgebung
+.vscode/
+.vs/
+.idea/
+
+# Temporäre Dateien
+*.tmp
+*.temp
+*.bak
+*.swp
+tmp/
+temp/
+
+# Log-Dateien
+*.log
+logs/
+
+# Paketmanager-Abhängigkeiten
+node_modules/
+
+# Generierte Build-Verzeichnisse
+dist/
+build/
+
+# Lokale Konfiguration und Umgebungsvariablen
+.env
+.env.local
+
+# Betriebssystem-Dateien
+Thumbs.db
+Desktop.ini
+.DS_Store
