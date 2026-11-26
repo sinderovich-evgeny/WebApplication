@@ -1,4 +1,4 @@
-# WebApplication
+# WebApplication – Entwicklungsprojekt
 
 ## Projektbeschreibung
 
